@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Lead Detail</title>
+</head>
+<body>
+
+<h2>{{ lead.name }}</h2>
+
+<p>Email: {{ lead.email }}</p>
+<p>Company: {{ lead.company }}</p>
+<p>Value: {{ lead.value }}</p>
+<p>Source: {{ lead.source }}</p>
+
+<a href="{{ url_for('leads') }}">Back</a>
+
+</body>
+</html>
